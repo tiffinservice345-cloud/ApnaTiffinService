@@ -1,0 +1,6 @@
+@ApnaTiffinService_HostAddress = http://localhost:5193
+
+GET {{ApnaTiffinService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
