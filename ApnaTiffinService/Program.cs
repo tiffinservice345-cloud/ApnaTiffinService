@@ -39,7 +39,7 @@ builder.Services.AddCors(options =>
 
 builder.Services.AddDbContext<ApplicationDBContext>(options =>
     options.UseSqlServer(
-        "Data Source=.;Initial Catalog=DabhoiwadTiffinServiceDB;Integrated Security=True;Encrypt=True;TrustServerCertificate=True"
+        "Data Source=apnatiffin.cn62q6e8yukm.ap-south-1.rds.amazonaws.com;Initial Catalog=DabhoiwadTiffinServiceDB;Persist Security Info=True;User ID=admin;Password=chand_2026;Trust Server Certificate=True"
     ));
 
 var app = builder.Build();
